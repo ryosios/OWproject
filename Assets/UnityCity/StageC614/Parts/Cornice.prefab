@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3686389258705446228
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6633489460060733634}
+  - component: {fileID: 6814739998297915887}
+  - component: {fileID: 578805796363547869}
+  m_Layer: 0
+  m_Name: Cornice
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6633489460060733634
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3686389258705446228}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6814739998297915887
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3686389258705446228}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2be6b07c4032eb6448a582ab2a645af1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityCity::UnityCity.BlockTransform
+  shape: 3
+  partRotation: {x: 0, y: 0, z: 0}
+  reference: {fileID: 0}
+  polygon:
+  - {x: -0.5, y: -0.5}
+  - {x: 0.5, y: -0.5}
+  - {x: 0.5, y: 0.5}
+  - {x: -0.5, y: 0.5}
+  segments: 32
+  rect:
+    anchorMin: {x: 0, y: 0, z: 0}
+    anchorMax: {x: 1, y: 1, z: 1}
+    pivot: {x: 0.5, y: 0.5, z: 0.5}
+    anchoredPosition: {x: 0, y: 0, z: 0}
+    sizeDelta: {x: 0, y: 0, z: 0}
+  tint: {r: 0.95, g: 0.85, b: 0.63, a: 1}
+--- !u!114 &578805796363547869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3686389258705446228}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0188711208d61942ba8ff050cf9dee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityCity::UnityCity.ProfileGenerator
+  width: 0.065
+  depth: 0.055
+  floorOffsets:
+  - -0.2
+  - -0.05

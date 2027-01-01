@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae8c7a5af55cfb04a842b2fdf78aa94d, type: 3}
+  m_Name: Catalog
+  m_EditorClassIdentifier: UnityCity::UnityCity.FurnitureCatalog
+  items:
+  - id: Chair_A
+    size: {x: 0.5, y: 0.8, z: 0.5}
+    prefab: {fileID: 8892789026570983849, guid: 8c0cfc2cfc2496e41a2ee0c14f7c9491, type: 3}
+    prewarm: 2
+    useFinish: 0
+    hasTop: 0
+    decoration: 0
+    action: 0
+  - id: Desk_A
+    size: {x: 1.6, y: 0.8, z: 0.8}
+    prefab: {fileID: 934920135210854513, guid: dba553a188b2b1c48a9bbf51696dd909, type: 3}
+    prewarm: 2
+    useFinish: 0
+    hasTop: 1
+    decoration: 0
+    action: 0
+  - id: Clock_A
+    size: {x: 0.3, y: 0.35, z: 0.15}
+    prefab: {fileID: 0}
+    prewarm: 0
+    useFinish: 0
+    hasTop: 0
+    decoration: 1
+    action: 0
+  - id: Crate_A
+    size: {x: 0.85, y: 0.85, z: 0.85}
+    prefab: {fileID: 1569127657775092997, guid: ac6b1252637aee84b952c220e801ce9e, type: 3}
+    prewarm: 1
+    useFinish: 0
+    hasTop: 0
+    decoration: 0
+    action: 1
+  - id: Token_A
+    size: {x: 0.25, y: 1, z: 0.25}
+    prefab: {fileID: 6027362533754721921, guid: 7dc18fe984b081947b6f155e331e48a9, type: 3}
+    prewarm: 1
+    useFinish: 0
+    hasTop: 0
+    decoration: 0
+    action: 2
+  finishes:
+  - {fileID: 2100000, guid: f592bf9f35550774f890ae6f057ea147, type: 2}
+  - {fileID: 2100000, guid: 95928fe3304ce2348b24944d8876c43c, type: 2}
+  - {fileID: 2100000, guid: 7d3f97255ef90d64aabe3717583cfb32, type: 2}
+  - {fileID: 2100000, guid: aea60012ebf6cec478dc066f59e1a9a6, type: 2}

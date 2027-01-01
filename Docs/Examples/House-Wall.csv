@@ -1,0 +1,4 @@
+placementId,assetId,parentId,surfaceId,x,y,z,yaw,materialId,rust,dirt,locked
+desk01,Desk_A,,Floor1,-1,0,0.8,0,Oak,0,0,true
+clock01,Clock_A,desk01,Top,0.25,0,0,15,Brass,0.3,0,false
+chair01,Chair_A,,Floor1,4,0,-0.5,0,Teal,0,0,false

@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d49b06577cb456941a3c0fee7efcfc01, type: 3}
+  m_Name: House
+  m_EditorClassIdentifier: UnityCity::UnityCity.InteriorLayout
+  buildingId: b3d225ab0b424d508667f7a863f3c817
+  revision: 1
+  rows:
+  - placementId: desk01
+    assetId: Desk_A
+    parentId: 
+    surfaceId: Floor1
+    materialId: Oak
+    position: {x: -1, y: 0, z: 0.8}
+    yaw: 0
+    rust: 0
+    dirt: 0
+    locked: 1
+    protectPose: 0
+    protectMaterial: 0
+  - placementId: clock01
+    assetId: Clock_A
+    parentId: desk01
+    surfaceId: Top
+    materialId: Brass
+    position: {x: 0.25, y: 0, z: 0}
+    yaw: 15
+    rust: 0.3
+    dirt: 0
+    locked: 0
+    protectPose: 0
+    protectMaterial: 0
+  - placementId: chair01
+    assetId: Chair_A
+    parentId: 
+    surfaceId: Floor1
+    materialId: Oak
+    position: {x: -1, y: 0, z: -0.5}
+    yaw: 0
+    rust: 0
+    dirt: 0
+    locked: 0
+    protectPose: 0
+    protectMaterial: 0

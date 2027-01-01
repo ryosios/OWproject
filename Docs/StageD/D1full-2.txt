@@ -1,0 +1,10 @@
+6000.3.27f2
+Windows 11  (10.0.26300)
+AMD Ryzen 9 7900X 12-Core Processor 
+NVIDIA GeForce RTX 4070 SUPER
+Direct3D11
+1280x720
+PC
+setup_ms=0.5152
+far_triangles=0
+timeStats=True
